@@ -1,0 +1,6 @@
+# Parameters needed to reconstruct the trained inference model.
+activations = silu
+n_layers = 3
+n_nodes = 360, 360, 360
+charge_scheme = 1
+norm_scheme = force
